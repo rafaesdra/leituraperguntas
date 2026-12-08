@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "123456789012",
+    "project_id": "leitura-com-perguntas-mvp",
+    "storage_bucket": "leitura-com-perguntas-mvp.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123456789012:android:1234567890abcdef",
+        "android_client_id": "android:com.aistudio.leituracomperguntas.abcxyz",
+        "package_name": "com.aistudio.leituracomperguntas.abcxyz"
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDummyKeyForBuildAndAppCheck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
